@@ -11,7 +11,7 @@ public class HelloController {
     @GetMapping("/api/message")
     public Message hello() {
         return new Message(
-            "Hello from my website api - CI/CD Version 2",
+            "Hello from my website api",
             "My Website",
             "Success"
         );
